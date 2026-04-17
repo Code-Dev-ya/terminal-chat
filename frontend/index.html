@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+    <meta name="theme-color" content="#000000"/>
+    <title>LINK://PRIVATE</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- login screen -->
+<div id="login">
+    <h1 class="logo">LINK://PRIVATE</h1>
+    <p class="sub">SECURE CHANNEL ESTABLISHED</p>
+    <p class="prompt">IDENTIFY YOURSELF</p>
+        <div class="btn-group">
+        <button onclick="setUser('YOU')">[ YOU ]</button>
+        <button onclick="setUser('HER')">[ HER ]</button>
+        </div>
+</div>
+
+<!-- chat screen -->
+    <div id="chat" class="hidden">
+    <div class="header">
+        <span class="header-title">LINK://PRIVATE</span>
+        <span class="header-status" id="status">● CONNECTING</span>
+    </div>
+    <div class="messages" id="messages"></div>
+    <div class="input-row">
+        <span class="input-prefix" id="prefix">&gt;</span>
+        <input type="text" id="msgInput" placeholder="type here..." autocomplete="off"/>
+        <button onclick="sendMessage()">SEND</button>
+        </div>
+    </div>
+
+<script src="app.js"></script>
+</body>
+</html>
